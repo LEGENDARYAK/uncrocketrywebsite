@@ -1,0 +1,64 @@
+{
+  "title": "Rocket classroom",
+  "eyebrow": "The flight school",
+  "welcomeTitle": "ROCKET\nCLASSROOM.",
+  "welcomeHint": "Choose a book, a desk, or the blackboard.",
+  "lessons": [
+    {
+      "id": "anatomy",
+      "hotspot": "lesson-anatomy",
+      "label": "Anatomy",
+      "title": "Rocket anatomy",
+      "eyebrow": "Model rocket basics",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      ],
+      "resourceIds": [
+        "rocket-anatomy",
+        "build-a-rocket"
+      ]
+    },
+    {
+      "id": "stability",
+      "hotspot": "lesson-stability",
+      "label": "Stability",
+      "title": "Stable flight",
+      "eyebrow": "Model rocket basics",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      ],
+      "resourceIds": [
+        "cg-and-cp",
+        "stable-flight",
+        "simulate-first"
+      ]
+    },
+    {
+      "id": "recovery",
+      "hotspot": "lesson-recovery",
+      "label": "Recovery",
+      "title": "Coming home",
+      "eyebrow": "Model rocket basics",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      ],
+      "resourceIds": [
+        "recovery-basics"
+      ]
+    },
+    {
+      "id": "launch",
+      "hotspot": "lesson-launch",
+      "label": "Launch day",
+      "title": "Launch day",
+      "eyebrow": "Model rocket basics",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua."
+      ],
+      "resourceIds": [
+        "model-rocket-safety",
+        "launch-day"
+      ]
+    }
+  ]
+}

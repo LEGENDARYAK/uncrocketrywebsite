@@ -1,0 +1,30 @@
+{
+  "name": "Rocketry at UNC",
+  "shortName": "ROCKETRY",
+  "brandSubtitle": "AT UNC–CHAPEL HILL",
+  "location": "Chapel Hill, North Carolina",
+  "university": "University of North Carolina at Chapel Hill",
+  "logo": "images/club-logo.png",
+  "email": "",
+  "meetingDetails": "",
+  "socials": [
+    {
+      "label": "Heel Life",
+      "url": "https://heellife.unc.edu/organization/rocketryclub",
+      "icon": "orbit"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/rocketryatunc/",
+      "icon": "instagram"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/rocketry-at-unc-chapel-hill-1093a3378/",
+      "icon": "linkedin"
+    }
+  ],
+  "siteUrl": "https://unc-rocketry-flight-lab.cvc-holdings-2934.chatgpt.site",
+  "description": "High-power and model rocketry at UNC–Chapel Hill.",
+  "joinLabel": "Contact"
+}

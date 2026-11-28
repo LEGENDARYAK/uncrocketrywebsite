@@ -1,0 +1,32 @@
+{
+  "_comment": "Files starting with _ are ignored. Copy this file, choose a unique slug, and edit the placeholders. Use an existing station until a new 3D target is implemented.",
+  "slug": "new-page",
+  "template": "world",
+  "station": "club",
+  "title": "New page",
+  "navLabel": "New page",
+  "navOrder": 60,
+  "description": "Rocketry at UNC–Chapel Hill.",
+  "eyebrow": "Rocketry at UNC",
+  "heading": "YOUR\nHEADER.",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "sections": [
+    {
+      "type": "prose",
+      "title": "Section heading",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      ]
+    },
+    {
+      "type": "links",
+      "title": "Useful links",
+      "items": [
+        {
+          "title": "The field guide",
+          "url": "/learn/"
+        }
+      ]
+    }
+  ]
+}

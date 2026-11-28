@@ -1,0 +1,15 @@
+{
+  "slug": "gallery",
+  "template": "world",
+  "station": "gallery",
+  "title": "Flight gallery",
+  "navLabel": "Gallery",
+  "navOrder": 40,
+  "description": "Rocketry at UNC\u2013Chapel Hill.",
+  "eyebrow": "From the club",
+  "heading": "FLIGHT\nGALLERY.",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "sections": [],
+  "scene": "launch",
+  "view": "gallery"
+}

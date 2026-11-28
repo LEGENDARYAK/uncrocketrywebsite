@@ -1,0 +1,28 @@
+{
+  "slug": "club",
+  "template": "world",
+  "station": "club",
+  "title": "The club",
+  "navLabel": "Club",
+  "navOrder": 10,
+  "description": "Rocketry at UNC–Chapel Hill.",
+  "eyebrow": "The crew",
+  "heading": "THE\nCLUB.",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "sections": [
+    {
+      "type": "prose",
+      "title": "High-power rocketry",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Model rockets",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      ]
+    }
+  ]
+}

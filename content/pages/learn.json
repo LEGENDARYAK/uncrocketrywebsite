@@ -1,0 +1,27 @@
+{
+  "slug": "learn",
+  "template": "world",
+  "station": "learn",
+  "title": "Field guide",
+  "navLabel": "Learn",
+  "navOrder": 30,
+  "description": "Model rocketry resources for Rocketry at UNC\u2013Chapel Hill.",
+  "eyebrow": "Model rocket basics",
+  "heading": "FIELD\nGUIDE.",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "sections": [
+    {
+      "type": "resources",
+      "title": "Start here",
+      "ids": [
+        "rocket-anatomy",
+        "model-rocket-safety"
+      ]
+    }
+  ],
+  "sceneLink": {
+    "page": "classroom",
+    "label": "Board the classroom",
+    "transition": "launch"
+  }
+}

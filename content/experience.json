@@ -1,0 +1,64 @@
+{
+  "defaultPalette": "after-hours",
+  "palettes": [
+    {
+      "id": "after-hours",
+      "label": "After hours",
+      "background": "#403650",
+      "ground": "#76527f",
+      "groundDark": "#4c365c",
+      "rock": "#97779b",
+      "ink": "#f3d8dc",
+      "rocket": "#f9d6ba",
+      "accent": "#ee938f",
+      "secondary": "#9ebbea",
+      "glow": "#d4f29b"
+    },
+    {
+      "id": "daydream",
+      "label": "Daydream",
+      "background": "#dab0c8",
+      "ground": "#c9819c",
+      "groundDark": "#9c5f86",
+      "rock": "#e7adc2",
+      "ink": "#392e54",
+      "rocket": "#fff0ca",
+      "accent": "#e9674c",
+      "secondary": "#b1b6ed",
+      "glow": "#e0f09d"
+    },
+    {
+      "id": "sundown",
+      "label": "Sundown",
+      "background": "#f4bc8f",
+      "ground": "#df8b78",
+      "groundDark": "#a15d78",
+      "rock": "#f2b69e",
+      "ink": "#55344d",
+      "rocket": "#fff1bb",
+      "accent": "#dc584b",
+      "secondary": "#b7b0de",
+      "glow": "#f3f5a9"
+    },
+    {
+      "id": "navy",
+      "label": "Deep space",
+      "background": "#101c2d",
+      "ground": "#192b43",
+      "groundDark": "#0d1728",
+      "rock": "#304762",
+      "ink": "#f7e5c2",
+      "rocket": "#fff0d0",
+      "accent": "#d66b3e",
+      "secondary": "#80b8d9",
+      "glow": "#f2c673"
+    }
+  ],
+  "labels": {
+    "launch": "Liftoff",
+    "reset": "Reset view",
+    "display": "Display",
+    "hint": "Drag to explore. Select an object.",
+    "subtitle": "High-power + model rocketry"
+  }
+}

@@ -1,0 +1,145 @@
+@import './classroom.css';
+@import './gallery.css';
+
+/* Shared navigation for the classroom and the launch world's focused TV. */
+.scene-interface {
+  color:var(--scene-ink);
+  isolation:isolate;
+}
+.scene-interface button,
+.scene-interface a {
+  pointer-events:auto;
+}
+body[data-scene]:not([data-scene='launch'])::before {
+  content:'';
+  position:fixed;
+  z-index:11;
+  inset:0 0 auto;
+  height:110px;
+  background:linear-gradient(var(--scene-background) 0%,color-mix(in srgb,var(--scene-background) 92%,transparent) 70%,transparent);
+  pointer-events:none;
+}
+.interior-heading {
+  position:absolute;
+  top:120px;
+  left:38px;
+  z-index:30;
+  pointer-events:none;
+}
+.interior-heading h2 {
+  font-size:clamp(30px,3vw,46px);
+  line-height:1;
+  letter-spacing:-.02em;
+  max-width:340px;
+  text-transform:uppercase;
+  margin-top:8px;
+}
+.interior-heading h2:focus { outline:none; }
+.interior-eyebrow {
+  display:block;
+  font-family:var(--mono);
+  font-size:10px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  opacity:.85;
+}
+.interior-return {
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  min-height:38px;
+  margin-top:14px;
+  font-family:var(--mono);
+  font-size:11px;
+  line-height:1.4;
+  text-decoration:underline;
+  text-underline-offset:4px;
+}
+.interior-return::before { content:'↙'; font-size:17px; text-decoration:none; }
+.interior-return:hover { color:var(--scene-glow); }
+.interior-actions {
+  position:absolute;
+  z-index:30;
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:9px;
+  pointer-events:auto;
+}
+.interior-button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  min-height:44px;
+  padding:10px 16px;
+  border:1px solid color-mix(in srgb,var(--scene-ink) 60%,transparent);
+  border-radius:3px;
+  background:var(--scene-background);
+  color:var(--scene-ink);
+  font-family:var(--mono);
+  font-size:11px;
+  line-height:1.4;
+  text-transform:uppercase;
+  letter-spacing:.025em;
+  transition:background .18s,color .18s,transform .18s;
+}
+.interior-button:hover,
+.interior-button[aria-pressed='true'] {
+  background:var(--scene-glow);
+  color:#302843;
+  transform:translateY(-2px);
+}
+.interior-button:disabled { cursor:default; opacity:.4; }
+body.interior-focused .interior-heading { top:98px; }
+body.interior-focused .interior-heading h2 { display:none; }
+body.interior-focused .interior-eyebrow { display:none; }
+body.interior-focused .interior-return {
+  margin-top:0;
+  padding:6px 10px;
+  background:var(--scene-background);
+  border-radius:2px;
+}
+body.interior-focused .classroom-actions { top:98px; }
+body.is-traveling .scene-interface { opacity:0; }
+body.is-traveling [data-launch] { pointer-events:none; }
+
+@media (max-width:760px) {
+  .interior-heading { top:142px; left:20px; }
+  body[data-scene]:not([data-scene='launch'])::before { height:136px; }
+  .interior-heading h2 { font-size:30px; max-width:260px; }
+  .interior-eyebrow { font-size:9px; }
+  .interior-return { margin-top:9px; min-height:36px; font-size:10px; }
+  .interior-button { padding:8px 12px; font-size:10px; }
+  body[data-scene='classroom'] .palette-control,
+  body[data-scene='gallery'] .palette-control { top:auto; bottom:18px; right:12px; }
+  body[data-scene='classroom'] .palette-swatches,
+  body[data-scene='gallery'] .palette-swatches { display:grid; grid-template-columns:repeat(2,44px); gap:0; }
+  body[data-scene='classroom'] .palette-swatch,
+  body[data-scene='gallery'] .palette-swatch { width:44px; height:44px; }
+  body[data-scene='classroom'] .control-bar,
+  body[data-scene='gallery'] .control-bar { left:20px; transform:none; }
+  body.interior-focused .interior-heading { top:140px; }
+  body.interior-focused .classroom-actions { top:130px; }
+  body.interior-focused .interior-heading h2 { display:none; }
+  body.interior-focused .interior-return { margin:0; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .interior-button { transition:none; }
+}
+html[data-motion='reduced'] .interior-button { transition:none; }
+
+@media(max-height:500px) and (min-width:560px) {
+  body[data-scene]:not([data-scene='launch'])::before { height:65px; }
+  .interior-heading { top:70px; left:20px; }
+  .interior-heading h2 { font-size:27px; }
+  .interior-eyebrow { display:none; }
+  body.interior-focused .interior-heading { top:62px; }
+  body.interior-focused .classroom-actions { top:62px; right:20px; }
+  .interior-return { margin-top:4px; }
+  body[data-scene='classroom'] .palette-control,
+  body[data-scene='gallery'] .palette-control { bottom:12px; right:16px; }
+  body[data-scene='classroom'] .palette-swatches,
+  body[data-scene='gallery'] .palette-swatches { display:flex; flex-direction:row; }
+}

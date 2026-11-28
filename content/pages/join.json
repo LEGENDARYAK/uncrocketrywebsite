@@ -1,0 +1,13 @@
+{
+  "slug": "join",
+  "template": "world",
+  "station": "join",
+  "title": "Make contact",
+  "navLabel": "Contact",
+  "navOrder": 50,
+  "description": "Rocketry at UNC–Chapel Hill.",
+  "eyebrow": "Rocketry at UNC",
+  "heading": "MAKE\nCONTACT.",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "sections": []
+}

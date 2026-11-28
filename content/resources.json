@@ -1,0 +1,129 @@
+{
+  "verifiedOn": "2026-11-20",
+  "resources": [
+    {
+      "id": "rocket-anatomy",
+      "title": "Model rocket anatomy",
+      "sourceTitle": "Model Rockets",
+      "provider": "NASA Glenn",
+      "type": "Guide",
+      "topic": "Basics",
+      "level": "Beginner",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/model-rockets/",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": "build-a-rocket",
+      "title": "Build a model rocket",
+      "sourceTitle": "How To: Build a Rocket",
+      "provider": "Estes Education",
+      "type": "Video",
+      "topic": "Building",
+      "level": "Beginner",
+      "url": "https://www.youtube.com/watch?v=IwbsxL6LexQ",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": "stable-flight",
+      "title": "Rocket stability",
+      "sourceTitle": "How To: Fly with Stability",
+      "provider": "Estes Education",
+      "type": "Video",
+      "topic": "Stability",
+      "level": "Beginner",
+      "url": "https://www.youtube.com/watch?v=6NHRbzA9buQ",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": "recovery-basics",
+      "title": "Parachute folding",
+      "sourceTitle": "How To: Fold a Parachute",
+      "provider": "Estes Education",
+      "type": "Video",
+      "topic": "Recovery",
+      "level": "Beginner",
+      "url": "https://www.youtube.com/watch?v=H9261CQ0v2E",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": "launch-day",
+      "title": "Group launch",
+      "sourceTitle": "How To: Launch with a Large Group",
+      "provider": "Estes Education",
+      "type": "Video",
+      "topic": "Launch day",
+      "level": "Beginner",
+      "url": "https://www.youtube.com/watch?v=IU-lh8m-Jp4",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": "model-rocket-safety",
+      "title": "Model Rocket Safety Code",
+      "sourceTitle": "Model Rocket Safety Code",
+      "provider": "National Association of Rocketry",
+      "type": "Reference",
+      "topic": "Safety",
+      "level": "Essential",
+      "url": "https://www.nar.org/ModelRocketSafetyCode",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": "cg-and-cp",
+      "title": "Center of gravity & pressure",
+      "sourceTitle": "Rocket Stability Condition",
+      "provider": "NASA Glenn",
+      "type": "Guide",
+      "topic": "Stability",
+      "level": "Beginner",
+      "url": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/conditions-for-rocket-stability/",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    },
+    {
+      "id": "simulate-first",
+      "title": "OpenRocket basics",
+      "sourceTitle": "Getting Started",
+      "provider": "OpenRocket",
+      "type": "Tool guide",
+      "topic": "Simulation",
+      "level": "Beginner",
+      "url": "https://openrocket.readthedocs.io/en/latest/setup/getting_started.html",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+    }
+  ],
+  "flightPrimer": {
+    "title": "Flight phases",
+    "source": "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/flight-of-a-model-rocket/",
+    "phases": [
+      {
+        "title": "Boost",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Coast",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Apogee",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      },
+      {
+        "title": "Recover",
+        "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      }
+    ]
+  },
+  "highPower": {
+    "title": "High-power certification",
+    "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "url": "https://www.nar.org/HPRCertification",
+    "sourceTitle": "NAR High Power Rocketry Certification"
+  },
+  "editorNotes": [
+    "Iteration 2 intentionally replaces body copy with lorem ipsum. Resource titles, providers, and verified destinations are retained; replace placeholder descriptions before publishing educational guidance.",
+    "The four YouTube video URLs were verified against search-indexed official Estes Education channel results and corroborated by the Estes video library. Direct YouTube fetching was throttled for some pages; no embed playback verification was performed.",
+    "Estes video library: https://estesrockets.com/pages/model-rocket-videos .",
+    "The NAR site returns HTTP 403 to some automated page fetches; its canonical pages are available in indexed official results. Use its exact published URLs rather than inventing replacements.",
+    "Do not display estimated viewing durations as exact: no exact duration was verified for every video.",
+    "These links supplement kit instructions and supervised club practice. They do not certify a design or authorize a launch."
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "slug": "projects",
+  "template": "world",
+  "station": "projects",
+  "title": "The build",
+  "navLabel": "Build",
+  "navOrder": 20,
+  "description": "Rocketry at UNC–Chapel Hill.",
+  "eyebrow": "Design · build · fly",
+  "heading": "THE\nBUILD.",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "sections": [
+    {
+      "type": "prose",
+      "title": "Airframe",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Simulation",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      ]
+    },
+    {
+      "type": "prose",
+      "title": "Recovery",
+      "paragraphs": [
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+      ]
+    }
+  ]
+}

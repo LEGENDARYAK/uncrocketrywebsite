@@ -1,0 +1,12 @@
+{
+  "slug": "classroom",
+  "template": "world",
+  "station": "learn",
+  "scene": "classroom",
+  "title": "Rocket classroom",
+  "description": "The model rocketry classroom aboard the Rocketry at UNC flight lab.",
+  "eyebrow": "Model rocket basics",
+  "heading": "ROCKET\nCLASSROOM.",
+  "intro": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+  "sections": []
+}

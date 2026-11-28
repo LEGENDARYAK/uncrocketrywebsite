@@ -1,0 +1,16 @@
+/* UI tokens. Scene colors live in content/experience.json and are applied at runtime. */
+:root {
+  --scene-background: #403650;
+  --scene-ground: #76527f;
+  --scene-ink: #f3d8dc;
+  --scene-accent: #ee938f;
+  --scene-secondary: #9ebbea;
+  --scene-glow: #d4f29b;
+  --paper: #fff1d5;
+  --paper-ink: #392e54;
+  --display: 'Launch Display', 'Arial Narrow', sans-serif;
+  --body: 'Launch Sans', Arial, sans-serif;
+  --mono: 'Launch Mono', monospace;
+  --ease: cubic-bezier(.22,.7,.28,1);
+  --gutter: clamp(24px, 3.6vw, 64px);
+}
